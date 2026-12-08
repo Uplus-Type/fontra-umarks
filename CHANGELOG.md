@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.5 — 8 December 2026
+
+- **The tab of the sidebar is named « U+Marks »** — its tooltip read `sidebar.umarks`, the key
+  Fontra looks up in a language table a plug-in cannot add to. The plug-in now sets the title of
+  the tab itself, right after it adds the panel (`sidebar-title.js`). Nothing else changes: the
+  panel, the document and the words are the same as in 0.1.4.
+
 ## 0.1.4 — 9 November 2026
 
 - **Fonts whose glyph sources carry a location, not a `locationBase`** — a UFO imported before
