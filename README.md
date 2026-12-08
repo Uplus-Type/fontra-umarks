@@ -58,6 +58,9 @@ Everything is plain ES modules, served as they are: no bundler, no build step, n
 from Fontra — everything comes from the `editorController` Fontra hands to `init`. To work on it,
 serve this folder as above and reload the editor after a change (with the cache disabled).
 
+Tests (Node, nothing to install): `node --test tests/*.test.mjs`. They read Fontra's sources, when
+they are at `~/GitHub/fontra` or `$FONTRA_SRC`, to check how the sidebar tab is built.
+
 ## License
 
 GPLv3, like Fontra. © U+Type / Jérémie Hornus.

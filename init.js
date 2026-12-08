@@ -5,6 +5,7 @@
 import { GhostsLayer, installGhostsLayer } from "./marks-layer.js";
 import { makeMarksPanel } from "./marks-panel.js";
 import { readRulesData } from "./rules.js";
+import { nameSidebarTab } from "./sidebar-title.js";
 
 const PANEL_ELEMENT_NAME = "panel-umarks";
 
@@ -40,6 +41,7 @@ export function init(editorController, pluginPath) {
   }
   const panel = new (customElements.get(PANEL_ELEMENT_NAME))(editorController);
   editorController.addSidebarPanel(panel, "right");
+  nameSidebarTab(panel.identifier);
 
   editorController.umarksLoading = (async () => {
     try {
